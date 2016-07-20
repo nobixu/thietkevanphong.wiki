@@ -1,0 +1,8 @@
+Khi [thiết kế văn phòng](http://thietkevanphongmienbac.vn/) cho giám đốc ngoài việc phải tạo được sự hài hòa cho không gian mà bạn còn phải thể hiện được đẳng cấp của một người chủ doanh nghiệp. Sau đây Nội thất Miền Bắc xin đưa ra phương án thiết kế giúp bạn tiết kiệm chi phí tối đa.
+Khi nhìn vào căn phòng này, chiếc [bàn giám đốc](http://noithatvanphongchaua.vn/ban-giam-doc-160.aspx) sẽ là vật dụng thể hiện được cấp độ của con người sử dụng nó. Việc lựa chọn một sản phẩm lớn có màu sắc hợp mệnh với lãnh đạo theo phong thủy là cách tốt nhất giúp nhà lãnh đạo trở nên quyền uy và thoải mái hơn khi làm việc.
+
+Để có được những quyết định sáng suốt, nhà lãnh đạo cần có những tư thế làm việc tốt nhất. Một chiếc [ghế giám đốc](http://noithatvanphongchaua.vn/ghe-giam-doc-161.aspx) cao cấp bọc da cao cấp sẽ giúp giám đốc luôn thấy hứng khởi và say mê trong công việc nhằm đưa ra những quyết định sáng suốt nhất cho hoạt động kinh doanh của công ty.
+
+Tủ [tủ tài liệu giám đốc cao cấp](http://noithatvanphongchaua.vn/tu-tai-lieu-giam-doc-190.aspx) đặt phía sau hay bên cạnh cũng là cách để tạo tâm lý tốt cho nhà lãnh đạo khi làm việc. Với sự vững vàng trong tâm lý, những quyết định chính xác sẽ được đưa ra.
+
+Hãy cùng nội thất Miền Bắc mang đến những [thiết kế nội thất văn phòng hiện đại](http://thietkenoithatpro.net.vn/thiet-ke-noi-that-van-phong-264-cat.aspx) cho từng doanh nghiệp bởi đây là điểm đầu tiên ghi dấu ấn tốt đối với khách hàng của bạn.
